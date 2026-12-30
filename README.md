@@ -55,10 +55,10 @@ En lugar de listar leyes por orden alfabético, el repositorio sigue una **estru
 
 ---
 
-## 🔍 Resumen Técnico por Bloque (Índice y Resumen desplegable a un click para cada bloque a continuación):
+## Resumen Técnico por Bloque (Índice y Resumen desplegable a un click para cada bloque a continuación):
 
 <details>
-<summary><strong>📜 Bloque I · Marco Constitucional y Núcleo Laboral</strong> (Carpetas <code>01</code> a <code>05</code>)</summary>
+<summary><strong>Bloque I · Marco Constitucional y Núcleo Laboral</strong> (Carpetas <code>01</code> a <code>05</code>)</summary>
 <br>
 
 ### 1. Constitución de la República (`01-constitucion-rbv`)
@@ -89,7 +89,7 @@ En lugar de listar leyes por orden alfabético, el repositorio sigue una **estru
 </details>
 
 <details>
-<summary><strong>🏥 Bloque II · Seguridad Social, Salud Laboral y Vivienda</strong> (Carpetas <code>06</code> a <code>11</code>)</summary>
+<summary><strong>Bloque II · Seguridad Social, Salud Laboral y Vivienda</strong> (Carpetas <code>06</code> a <code>11</code>)</summary>
 <br>
 
 ### 6. Ley Orgánica del Sistema de Seguridad Social — LOSSS (`06-losss`)
@@ -125,7 +125,7 @@ En lugar de listar leyes por orden alfabético, el repositorio sigue una **estru
 </details>
 
 <details>
-<summary><strong>🧾 Bloque III · Normativa Parafiscal, Tributaria, Cambiaria y Civil</strong> (Carpetas <code>12</code> a <code>16</code>)</summary>
+<summary><strong>Bloque III · Normativa Parafiscal, Tributaria, Cambiaria y Civil</strong> (Carpetas <code>12</code> a <code>16</code>)</summary>
 <br>
 
 ### 12. Ley del INCES (`12-inces`)
@@ -156,7 +156,7 @@ En lugar de listar leyes por orden alfabético, el repositorio sigue una **estru
 </details>
 
 <details>
-<summary><strong>🏛️ Bloque IV · Procedimiento Judicial y Resolución de Conflictos</strong> (Carpeta <code>17</code>)</summary>
+<summary><strong>Bloque IV · Procedimiento Judicial y Resolución de Conflictos</strong> (Carpeta <code>17</code>)</summary>
 <br>
 
 ### 17. Ley Orgánica Procesal del Trabajo — LOPTRA (`17-loptra`)
