@@ -20,7 +20,7 @@ La correcta gestión y auditoría de las relaciones laborales en Venezuela exige
 
 ---
 
-## 🏗️ Cómo está Organizado este Compendio (Jerarquía Normativa y Funcional)
+## Cómo está Organizado este Compendio (Jerarquía Normativa y Funcional)
 
 En lugar de listar leyes por orden alfabético, el repositorio sigue una **estructura de cuatro bloques** que refleja la pirámide jurídica y el ciclo operativo de una relación laboral:
 
