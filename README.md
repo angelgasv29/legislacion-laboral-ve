@@ -55,7 +55,7 @@ En lugar de listar leyes por orden alfabético, el repositorio sigue una **estru
 
 ---
 
-## 🔍 Resumen Técnico por Bloque
+## 🔍 Resumen Técnico por Bloque (índice y resumen desplegable a un click en cada bloque):
 
 <details>
 <summary><strong>📜 Bloque I · Marco Constitucional y Núcleo Laboral</strong> (Carpetas <code>01</code> a <code>05</code>)</summary>
